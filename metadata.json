@@ -1,0 +1,6 @@
+{
+  "name": "ConnectHub",
+  "description": "A modern full-stack social media platform for sharing moments, connecting with creators, liking, commenting, and following.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
